@@ -6,6 +6,10 @@
 
 Create playful, classroom-ready scissor-skills pizza worksheets in seconds right from your browser—no design software required. **Cutting Pizza Activity Worksheet Maker** lets teachers, parents, and occupational therapists customize the arched headline, activity instructions, total pizza slices, pre-placed pieces, toppings, optional counting or fraction overlays, and curated print themes, then export a razor-sharp 100% vector PDF where every cut-out slice matches the pizza pan at an exact 1:1 scale.
 
+Visit [https://printreadytool.com/tools/cutting-pizza-activity-worksheet-maker](https://printreadytool.com/tools/cutting-pizza-activity-worksheet-maker) to try out online tool.
+
+![Cutting Pizza Activity Worksheet Maker](https://static.printreadytool.com/tool-preview/1798684277186-3wvx1f.png)
+
 ## Key Features
 
 - **1:1 True-to-Scale Vector Cutting & Gluing** — Every pizza pan and bottom cut-out slice shares the exact same physical wedge geometry and radius, so kids can cut along the dashed scissor line and glue real paper slices cleanly into place.
@@ -20,21 +24,21 @@ Create playful, classroom-ready scissor-skills pizza worksheets in seconds right
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white coloring-book outlines on clean white paper | Low-ink classroom batches and color-cut-and-glue activities |
-| **Sunny Pizzeria** | Pro | Bright yellow border frame, comic red-outlined arched title, and classic full-color pizza | Vibrant preschool craft stations, party activities, and laminated play mats |
-| **Pastel Playroom** | Pro | Soft coral-peach frame, warm cream canvas, and gentle mint & buttercream hues | Nursery playrooms, calm sensory corners, and homeschool binders |
-| **Kraft Bakery** | Pro | Warm kraft-paper backdrop with artisanal terracotta and espresso-ink accents | Rustic pizzeria theme units, pretend-play menus, and warm classroom displays |
+| Theme               | Tier | Visual Style                                                                              | Best For                                                                     |
+| ------------------- | ---- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **Ink Saver**       | Free | Crisp black-and-white coloring-book outlines on clean white paper                         | Low-ink classroom batches and color-cut-and-glue activities                  |
+| **Sunny Pizzeria**  | Pro  | Bright yellow border frame, comic red-outlined arched title, and classic full-color pizza | Vibrant preschool craft stations, party activities, and laminated play mats  |
+| **Pastel Playroom** | Pro  | Soft coral-peach frame, warm cream canvas, and gentle mint & buttercream hues             | Nursery playrooms, calm sensory corners, and homeschool binders              |
+| **Kraft Bakery**    | Pro  | Warm kraft-paper backdrop with artisanal terracotta and espresso-ink accents              | Rustic pizzeria theme units, pretend-play menus, and warm classroom displays |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using **Ink Saver** include a subtle centered `PrintReadyTool.com` footer credit; Pro members and all Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -54,21 +58,27 @@ Create playful, classroom-ready scissor-skills pizza worksheets in seconds right
 ## Frequently Asked Questions
 
 ### Will the cut-out slices actually fit inside the pizza pan when printed?
+
 Yes. The worksheet automatically keeps every bottom cut-out slice at the exact same radius and wedge angle as the pizza pan. For best fit, select **Actual Size** or **100% Scale** in your PDF print dialog.
 
 ### How does the Extra Decoy Cut-Out Slice work across modes?
+
 In **Cut & Glue** mode, it adds one extra slice to the bottom strip so children stop once the pizza is full. In **Counting** mode, the extra slice carries an unmatched topping count, and in **Fractions** mode, it displays a mismatched fraction label for extra practice.
 
 ### Can kids color the pizza slices before cutting?
+
 Yes. Select the free **Ink Saver** theme to print clean, uncolored black-and-white line art designed for crayons, colored pencils, or markers before cutting and gluing.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch freely between **Sunny Pizzeria**, **Pastel Playroom**, and **Kraft Bakery** to inspect every detail in real time, or use **Ink Saver** for free PDF downloads.
 
 ### Does the printed worksheet include a watermark?
+
 Free-tier downloads using **Ink Saver** include a small, centered `PrintReadyTool.com` credit along the bottom margin. Pro users and all Pro themes export with zero watermark.
 
 ### What paper weight works best for scissor and glue activities?
+
 Standard 24–28 lb (90–105 gsm) copy paper is easiest for beginner scissors and glue sticks, while 65 lb (176 gsm) light cardstock works great if you want sturdier reusable laminated pizza pieces.
 
 ## Keywords
